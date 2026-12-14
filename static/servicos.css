@@ -1,20 +1,47 @@
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-body {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background-color: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
+
+h1 {
+    text-align: left;
 }
 
-body > img {
-    display: block;
-    max-width: 100%;
-    width: 100%;
-    max-height: 360px;
-    object-fit: cover;
-    margin:  auto;
+body {
+    background-image: url(../static/img/servicos.jpeg);
+    background-position: center auto;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "comic sans";
+    font-size: 20px;
+    color: black
+}
+
+
+/* Remove margens padrão da página */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Barra superior */
+header {
+    background-color: #164974; /* Azul escuro combinando com a logo */
+    padding: 15px 30px;
+}
+
+/* Alinha os links lado a lado */
+nav {
+    display: flex;
+    gap: 25px; /* Espaço entre os links */
+    align-items: center;
+}
+
+/* Estilo dos textos dos links */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #f4b342; /* Amarelo da logo ao passar o mouse */
 }
