@@ -8,14 +8,12 @@ app = Flask(__name__)
 @app.route("/")
 
 def home():
-    return render_template('index.html')
-
+    return render_template('home.html')
 
 @app.route('/sobre')
 def sobre():
     return render_template('sobre.html')
 
-    
 @app.route('/servicos')
 def sobre():
     return render_template('servicos.html')
@@ -24,3 +22,6 @@ def sobre():
 def sobre():
     return render_template("parcerias.html")
 
+
+if __name__ == '__main__':
+    app.run(debug=True)

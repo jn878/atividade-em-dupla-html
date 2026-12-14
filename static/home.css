@@ -25,17 +25,16 @@ h1 {
     text-decoration: overline;
 }
 h2 {
-    color: rgb(0, 119, 255);
+    color: rgb(0, 0, 0);
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     text-align: center;
-    font-size: 10px;
-    margin: 5px;
-
+    font-size: 15px;
+    margin: 2px;
 
 
 }
 body {
-    background-image: url(../static/img/Gemini_Generated_Image_n4tgnn4tgnn4tgnn.jpeg);
+    background-image: url(../static/img/background\ home.jpeg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -44,4 +43,36 @@ body {
     font-size: 20px;
     color: black
 }
+
+/* Remove margens padrão da página */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Barra superior */
+header {
+    background-color: #164974; /* Azul escuro combinando com a logo */
+    padding: 15px 30px;
+}
+
+/* Alinha os links lado a lado */
+nav {
+    display: flex;
+    gap: 25px; /* Espaço entre os links */
+    align-items: center;
+}
+
+/* Estilo dos textos dos links */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #f4b342; /* Amarelo da logo ao passar o mouse */
+}
+
 
