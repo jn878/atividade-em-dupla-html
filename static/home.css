@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body-index {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center auto;
+    align-items: center auto;
+    height: 100vh;
+    color: #333;
+}
+
+
+h1 {
+    color: rgb(0, 113, 241);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 30px;
+    margin: 50px;
+    text-decoration: overline;
+}
+h2 {
+    color: rgb(0, 119, 255);
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    font-size: 10px;
+    margin: 5px;
+
+
+
+}
+body {
+    background-image: url(../static/img/Gemini_Generated_Image_n4tgnn4tgnn4tgnn.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: "comic sans";
+    font-size: 20px;
+    color: black
+}
+
